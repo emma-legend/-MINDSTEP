@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MINDSTEP - Understand every step. Learn beyond answers.">
+    <title>MINDSTEP | Learn Beyond Answers</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">MIND<span>STEP.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#learning">Explore Learning</a>
+                <a href="#about">About Us</a>
+            </div>
+
+            <a href="#learning" class="nav-button">Start Learning</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A NEW WAY TO LEARN</p>
+
+                <h1>
+                    Don't just find answers.
+                    <span>Understand them.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover concepts, understand your mistakes,
+                    and build knowledge one step at a time.
+                    Your learning journey starts here.
+                </p>
+
+                <a href="#learning" class="primary-button">
+                    Explore Learning →
+                </a>
+
+                <p class="privacy-note">
+                    No account. No email. Just learning.
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <p class="card-label">YOUR LEARNING JOURNEY</p>
+                    <div class="visual-icon">Aa</div>
+                    <h2>Think. Learn. Grow.</h2>
+                    <p>Every mistake is a chance to understand more.</p>
+
+                    <div class="mini-progress">
+                        <span></span>
+                    </div>
+                    <small>One step at a time</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Section -->
+        <section class="learning-section" id="learning">
+            <p class="eyebrow">EXPLORE & DISCOVER</p>
+            <h2>Where would you like to begin?</h2>
+            <p>Choose a learning experience and start exploring.</p>
+
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <span class="card-number">01</span>
+                    <h3>Learning Library</h3>
+                    <p>Explore lessons, concepts and clear explanations.</p>
+                   <a href="#library">Explore →</a>
+                </article>
+
+                <article class="learning-card">
+                    <span class="card-number">02</span>
+                    <h3>Knowledge Check</h3>
+                    <p>Discover what you already understand.</p>
+                    <a href="#knowledge-check">Explore →</a>
+                </article>
+
+                <article class="learning-card">
+                    <span class="card-number">03</span>
+                    <h3>Mistake Detective</h3>
+                    <p>Find out why an answer might be incorrect.</p>
+                   <a href="#mistake-detective">Explore →</a>
+                </article>
+
+                <article class="learning-card">
+                    <span class="card-number">04</span>
+                    <h3>Practice Zone</h3>
+                    <p>Strengthen your knowledge through practice.</p>
+                   <a href="#practice-zone">Explore →</a>
+                </article>
+            </div>
+        </section>
+
+<!-- LEARNING LIBRARY -->
+<section class="platform-section" id="library">
+    <p class="eyebrow">LEARNING LIBRARY</p>
+    <h2>Explore. Understand. Discover.</h2>
+    <p>Build your English knowledge one concept at a time.</p>
+
+    <div class="learning-grid">
+        <article class="learning-card">
+            <span class="card-number">LESSON 01</span>
+            <h3>Parts of Speech</h3>
+            <p>Understand nouns, verbs, adjectives and more.</p>
+          <a href="#parts-of-speech">Start lesson →</a>
+        </article>
+
+        <article class="learning-card">
+            <span class="card-number">LESSON 02</span>
+            <h3>Sentence Structure</h3>
+            <p>Learn how words work together to form sentences.</p>
+          <a href="#sentence-structure">Start lesson →</a>
+        </article>
+
+        <article class="learning-card">
+            <span class="card-number">LESSON 03</span>
+            <h3>Verb Tenses</h3>
+            <p>Understand past, present and future actions.</p>
+     <a href="#verb-tenses">Start lesson →</a>
+        </article>
+
+        <article class="learning-card">
+            <span class="card-number">LESSON 04</span>
+            <h3>Punctuation</h3>
+            <p>Make sentences clearer with punctuation.</p>
+         <a href="#punctuation">Start lesson →</a>
+        </article>
+    </div>
+</section>
+
+<!-- KNOWLEDGE CHECK -->
+<section class="platform-section feature-section" id="knowledge-check">
+    <p class="eyebrow">TEST YOUR UNDERSTANDING</p>
+    <h2>Knowledge Check</h2>
+    <p>Choose the correct answer and discover what you understand.</p>
+
+    <div class="feature-panel">
+        <p class="card-number" id="questionNumber">QUESTION 1 OF 3</p>
+        <h3 id="questionText">Which word is the verb?</h3>
+
+        <div id="answerOptions">
+            <button class="answer-option" data-answer="0">Beautiful</button>
+            <button class="answer-option" data-answer="1">Run</button>
+            <button class="answer-option" data-answer="2">School</button>
+        </div>
+
+        <p id="quizFeedback" aria-live="polite">
+            Select an answer to begin.
+        </p>
+
+        <button class="primary-button" id="nextQuestion">
+            Next question →
+        </button>
+    </div>
+</section>
+
+<!-- MISTAKE DETECTIVE -->
+<section class="platform-section" id="mistake-detective">
+    <p class="eyebrow">LEARN FROM MISTAKES</p>
+    <h2>Mistake Detective</h2>
+    <p>Explore a common grammar mistake and understand the rule behind it.</p>
+
+    <div class="feature-panel">
+        <h3>Which sentence is correct?</h3>
+
+        <p class="example-sentence">A. She go to school every day.</p>
+        <p class="example-sentence">B. She goes to school every day.</p>
+
+        <button class="answer-option detective-answer" data-correct="false">
+            Sentence A
+        </button>
+
+        <button class="answer-option detective-answer" data-correct="true">
+            Sentence B
+        </button>
+
+        <p id="detectiveFeedback" aria-live="polite">
+            Choose a sentence to investigate.
+        </p>
+    </div>
+</section>
+
+<!-- PRACTICE ZONE -->
+<section class="platform-section feature-section" id="practice-zone">
+    <p class="eyebrow">BUILD YOUR SKILLS</p>
+    <h2>Practice Zone</h2>
+    <p>Try building a grammatically correct sentence.</p>
+
+    <div class="feature-panel">
+        <h3>Complete the sentence</h3>
+        <p>They _____ playing football.</p>
+
+        <div id="practiceOptions">
+            <button class="answer-option" data-correct="false">is</button>
+            <button class="answer-option" data-correct="true">are</button>
+            <button class="answer-option" data-correct="false">am</button>
+        </div>
+
+        <p id="practiceFeedback" aria-live="polite">
+            Select the missing word.
+        </p>
+    </div>
+</section>
+
+<!-- PROGRESS -->
+<section class="platform-section" id="progress">
+    <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+    <h2>My Progress</h2>
+    <p>Your learning activity, saved locally in this browser.</p>
+
+    <div class="learning-grid">
+        <div class="feature-panel">
+            <h3>Quiz questions answered</h3>
+            <p class="progress-number" id="answeredCount">0</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Correct answers</h3>
+            <p class="progress-number" id="correctCount">0</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Practice completed</h3>
+            <p class="progress-number" id="practiceCount">0</p>
+        </div>
+    </div>
+</section>
+
+<!-- LEARNING INSIGHTS -->
+<section class="platform-section feature-section" id="insights">
+    <p class="eyebrow">LEARN SMARTER</p>
+    <h2>Learning Insights</h2>
+
+    <div class="learning-grid">
+        <article class="learning-card">
+            <h3>Understand before memorising</h3>
+            <p>Try explaining a grammar rule in your own words.</p>
+        </article>
+
+        <article class="learning-card">
+            <h3>Learn through examples</h3>
+            <p>Compare correct and incorrect sentences.</p>
+        </article>
+
+        <article class="learning-card">
+            <h3>Practise regularly</h3>
+            <p>Short, focused practice can help reinforce learning.</p>
+        </article>
+
+        <article class="learning-card">
+            <h3>Review your mistakes</h3>
+            <p>Look for the rule behind an incorrect answer.</p>
+        </article>
+    </div>
+</section>
+
+<!-- OUR IMPACT -->
+<section class="platform-section" id="impact">
+    <p class="eyebrow">OUR PURPOSE</p>
+    <h2>Education should create understanding.</h2>
+
+    <div class="feature-panel">
+        <h3>The problem we're addressing</h3>
+        <p>
+            Students can sometimes memorise answers without
+            understanding the concepts behind them.
+        </p>
+
+        <h3>Our approach</h3>
+        <p>
+            MINDSTEP combines explanations, knowledge checks,
+            mistake analysis and targeted practice to support
+            deeper learning.
+        </p>
+
+        <h3>Our future vision</h3>
+        <p>
+            Expand into more subjects, improve accessibility
+            and evaluate the platform with student feedback.
+        </p>
+    </div>
+</section>
+
+<!-- LESSON 01: PARTS OF SPEECH -->
+<section class="platform-section" id="parts-of-speech">
+    <div class="section-heading">
+        <h2>Lesson 01: Parts of Speech</h2>
+        <p>Learn how different words work in a sentence.</p>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-panel">
+            <h3>Noun</h3>
+            <p>A noun names a person, place, thing, or idea.</p>
+            <p><strong>Example:</strong> The student reads a book.</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Verb</h3>
+            <p>A verb expresses an action or a state.</p>
+            <p><strong>Example:</strong> Birds fly in the sky.</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Adjective</h3>
+            <p>An adjective describes a noun.</p>
+            <p><strong>Example:</strong> She has a beautiful bag.</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Adverb</h3>
+            <p>An adverb can describe a verb, adjective, or another adverb.</p>
+            <p><strong>Example:</strong> He runs quickly.</p>
+        </div>
+    </div>
+</section>
+
+<!-- LESSON 02: SENTENCE STRUCTURE -->
+<section class="platform-section" id="sentence-structure">
+    <div class="section-heading">
+        <h2>Lesson 02: Sentence Structure</h2>
+        <p>Understand how words combine to communicate complete ideas.</p>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-panel">
+            <h3>Subject</h3>
+            <p>The subject tells us who or what the sentence is about.</p>
+            <p><strong>Example:</strong> The children play outside.</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Verb</h3>
+            <p>The verb tells us what the subject does or is.</p>
+            <p><strong>Example:</strong> The children <strong>play</strong> outside.</p>
+        </div>
+
+        <div class="feature-panel">
+            <h3>Object</h3>
+            <p>An object receives the action of a verb.</p>
+            <p><strong>Example:</strong> Sara reads a book.</p>
+        </div>
+    </div>
+</section>
+<!-- Lesson 03: Verb Tenses -->
+<section class="platform-section" id="verb-tenses">
+    <div class="section-heading">
+        <h2>Lesson 03: Verb Tenses</h2>
+        <p>Learn how verbs show when an action happens.</p>
+    </div>
+    <div class="feature-grid">
+        <div class="feature-panel">
+            <h3>Present Tense</h3>
+            <p>I play football.</p>
+        </div>
+        <div class="feature-panel">
+            <h3>Past Tense</h3>
+            <p>I played football.</p>
+        </div>
+        <div class="feature-panel">
+            <h3>Future Tense</h3>
+            <p>I will play football.</p>
+        </div>
+    </div>
+</section>
+<!-- Lesson 04: Punctuation -->
+<section class="platform-section" id="punctuation">
+    <div class="section-heading">
+        <h2>Lesson 04: Punctuation</h2>
+        <p>Learn how punctuation makes sentences clear.</p>
+    </div>
+    <div class="feature-grid">
+        <div class="feature-panel">
+            <h3>Full Stop (.)</h3>
+            <p>I enjoy learning.</p>
+        </div>
+        <div class="feature-panel">
+            <h3>Question Mark (?)</h3>
+            <p>What are you learning?</p>
+        </div>
+        <div class="feature-panel">
+            <h3>Comma (,)</h3>
+            <p>I like English, science, and art.</p>
+        </div>
+    </div>
+</section>
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <p class="eyebrow">OUR BELIEF</p>
+            <h2>Learning is more than getting an answer.</h2>
+            <p>
+                Real learning happens when you understand
+                the thinking behind an answer.
+                MINDSTEP is designed to make that journey easier.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MINDSTEP. Understand every step.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
